@@ -132,7 +132,9 @@ java -cp src Main
 
 ## 📸 Screenshots
 
-> *(Add screenshots of your running program here)*
+<img width="1126" height="488" alt="image" src="https://github.com/user-attachments/assets/5c23b73a-4f38-4635-9448-746862fbc891" />
+<img width="1157" height="775" alt="image" src="https://github.com/user-attachments/assets/55a8d593-9545-406d-8b55-45d8fd8d5202" />
+
 
 ```
 ===== LIBRARY MANAGEMENT SYSTEM =====
